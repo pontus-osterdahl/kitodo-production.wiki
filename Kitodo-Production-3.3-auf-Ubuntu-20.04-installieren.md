@@ -1,4 +1,4 @@
-Diese Anleitung basiert auf die offizielle [Installationsanleitung-für-Kitodo.Production-3.3](https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung-f%C3%BCr-Kitodo.Production-3.3) und unterscheidet sich nur in Punkten relevant für Ubuntu 20.04, hauptsächlich in der Verwendung von Tomcat 9 statt Tomcat 8.
+Diese Anleitung basiert auf die offizielle [Installationsanleitung-für-Kitodo.Production-3.3](https://github.com/kitodo/kitodo-production/wiki/Installationsanleitung-f%C3%BCr-Kitodo.Production-3.3). Sie unterscheidet sich hauptsächlich in einigen Punkten relevant für Ubuntu 20.04, sowie in der Verwendung von Tomcat 9 statt Tomcat 8.
 
 ## Übersicht
 1. [Vorbereitende Schritte](#1-vorbereitende-schritte)  
